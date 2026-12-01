@@ -1,0 +1,51 @@
+.important{
+    background:#fff;
+    padding:100px 8%;
+    text-align:center;
+}
+
+.sub-heading{
+    display:inline-block;
+    letter-spacing:6px;
+    font-size:20px;
+    border-top:1px solid #777;
+    border-bottom:1px solid #777;
+    padding:8px 20px;
+    margin-bottom:70px;
+    color:#555;
+}
+
+.important-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:70px;
+}
+
+.important-card{
+    text-align:center;
+}
+
+.icon{
+    margin-bottom:30px;
+    color:#222;
+    align-items: center;
+}
+
+.important-card h2{
+    font-size:40px;
+    font-family:"Bebas Neue", sans-serif;
+    margin-bottom:20px;
+}
+
+.important-card p{
+    font-size:18px;
+    line-height:1.8;
+    color:#555;
+}
+
+@media(max-width:992px){
+    .important-grid{
+        grid-template-columns:1fr;
+        gap:50px;
+    }
+}

@@ -1,0 +1,97 @@
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 70vh;
+  background-color: #fae0d5;
+  padding: 20px;
+  font-family: sans-serif;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  background-color: #f9f2ef;
+  border: 3px solid #000000;
+  padding: 60px 40px;
+  max-width: 1200px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.subtitle {
+  font-size: 20px;
+  letter-spacing: 4px;
+  color: #636262;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+}
+
+.title {
+  font-size: 36px;
+  font-weight: bold;
+  letter-spacing: 0px;
+  color: #000000;
+  margin: 0 0 20px 0;
+  background: linear-gradient(180deg, transparent 60%, #fa9ada 60%);
+  padding-bottom: 2px;
+}
+
+.description {
+  font-size: 17px;
+  line-height: 1.6;
+  color: #1c1b1b;
+  max-width: 500px;
+  margin-bottom: 40px;
+}
+
+.buttonGroup {
+  display: flex;
+  gap: 15px;
+  width: 100%;
+  justify-content: center;
+}
+
+.btn {
+  padding: 15px 25px;
+  font-size: 20px;
+  font-weight: bold;
+  letter-spacing: 0px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-transform: uppercase;
+  border: 6px solid #000000;
+}
+
+.btnPrimary {
+  background-color: #f3eeee;
+  color: #191515;
+}
+
+.btnPrimary:hover {
+  background-color: #ee8bcc;
+  color: #060505;
+}
+
+.btnSecondary {
+  background-color: transparent;
+  color: #000000;
+}
+
+.btnSecondary:hover {
+  background-color: #f192d5;
+  color: #080707;
+}
+
+@media (max-width: 480px) {
+  .buttonGroup {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .btn {
+    width: 100%;
+  }
+}

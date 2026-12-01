@@ -1,0 +1,76 @@
+.testimonial-section{
+    background-image:url(../assets/images/brush.png);
+    padding:100px 0;
+    height: 900px;
+}
+
+.container{
+    width:85%;
+    margin:auto;
+    background:#f5e0d1;
+    padding:60px;
+    text-align:center;
+}
+
+.container h1{
+    font-size:40px;
+    margin:20px 0 50px;
+    font-weight:bold;
+     display: inline-block;
+    background:linear-gradient(180deg, transparent 60%, #fa9ada 60%);
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+}
+
+.card{
+    border:2px solid #333;
+    padding:30px;
+    text-align:left;
+    background:#fff;
+}
+
+.card img{
+    width:60px;
+    height:60px;
+    border-radius:50%;
+}
+
+.card h3{
+    margin-top:10px;
+    font-size:24px;
+}
+
+.card span{
+    color:gray;
+}
+
+.card p{
+    margin-top:20px;
+    line-height:1.7;
+}
+
+.stars{
+    color:#ff69b4;
+    font-size:22px;
+    margin:15px 0;
+}
+
+.swiper {
+  padding: 20px 40px;
+}
+
+.swiper-button-next,
+.swiper-button-prev {
+  color: black;
+}
+.profile-img{
+    width:70px;
+    height:70px;
+    border-radius:50%;
+    object-fit:cover;
+    margin-bottom:15px;
+}

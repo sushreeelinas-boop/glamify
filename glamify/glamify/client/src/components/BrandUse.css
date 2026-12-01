@@ -1,0 +1,64 @@
+.brands {
+  background: #fff;
+  padding: 80px 0;
+  overflow: hidden;
+}
+
+.brands-title {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.brands-title span {
+  font-size: 50px;
+  font-weight: 900;
+  text-transform: uppercase;
+  color: #111;
+  position: relative;
+  display: inline-block;
+  background:linear-gradient(180deg, transparent 60%, #fa9ada 60%);
+}
+
+.brands-title span::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 8px;
+  width: 100%;
+  height: 14px;
+  background: #f6b8d6;
+  z-index: -1;
+}
+
+.brands-slider {
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.brands-track {
+  display: flex;
+  width: max-content;
+  animation: marquee 18s linear infinite;
+}
+
+.brand {
+  font-size: 52px;
+  font-weight: 300;
+  color: #cfcfcf;
+  margin: 0 70px;
+  letter-spacing: 2px;
+  transition: .3s;
+}
+
+.brand:hover {
+  color: #000;
+}
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}

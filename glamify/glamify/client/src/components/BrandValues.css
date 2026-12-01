@@ -1,0 +1,69 @@
+.brand-values {
+  
+  background: #fff;
+  padding: 100px 80px;
+  justify-content: space-between;
+  align-items: flex-start;
+  display: flex;
+  gap: 50px;
+  text-align: center;
+}
+
+.value-card {
+  display: flex;
+  float:1;
+  flex-direction: column;
+  align-items: center;
+  align-items: center;
+}
+
+.icon-circle {
+  width: 80px;
+  height: 80px;
+  margin-bottom: 25px;
+  margin: 0 auto 25px;
+  border-radius: 50%;
+  background: #faf7f4;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+  
+}
+
+.value-card h2 {
+  font-size: 32px;
+  margin: 20px 0;
+  color: #111;
+  font-family: "Bebas Neue", sans-serif;
+  letter-spacing: 1px;
+}
+
+.value-card p {
+  max-width: 320px;
+  color: #555;
+  font-size: 18px;
+  line-height: 1.8;
+  margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+  .brand-values {
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+   
+  }
+   .value-card {
+    width: 100%;
+  }
+
+
+  .value-card h2 {
+    font-size: 28px;
+  }
+
+  .value-card p {
+    font-size: 16px;
+  }
+}

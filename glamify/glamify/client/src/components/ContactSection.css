@@ -1,0 +1,45 @@
+.contact-section{
+  display:flex;
+  min-height:100vh;
+  width: 100%;
+  background: #ffffff;
+}
+
+.contact-left{
+  width:60%;
+  padding:80px;
+  background:#fdfdfd;
+  text-align:center;
+  
+  
+}
+
+.contact-right{
+  width:60%;
+  height:100vh;
+  
+}
+
+.contact-item{
+  margin:40px 0;
+}
+
+.icon{
+  font-size:30px;
+  color:#1e1d1d;
+  margin: 0 auto 15px
+}
+
+.contact-left h1{
+  
+  font-size:50px;
+  margin-bottom:70px;
+  background:linear-gradient(180deg, transparent 60%, #fa9ada 60%);
+  display: inline-block;
+  z-index: -1;
+  width: 90;
+}
+
+.contact-left h3{
+  margin:19px 0;
+}
